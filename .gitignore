@@ -1,0 +1,37 @@
+# Dependency directories
+node_modules/
+.maven/
+
+# Build outputs
+target/
+dist/
+build/
+out/
+bin/
+
+# Databases
+backend/data/
+*.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.log.*
+null
+
+# IDE and Editor configs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.classpath
+.project
+.settings/
+.nb-gradle/
+*.iml

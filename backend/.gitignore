@@ -1,0 +1,12 @@
+# Build files
+target/
+
+# Local databases
+data/
+
+# IDE files
+.idea/
+.settings/
+.project
+.classpath
+*.iml
