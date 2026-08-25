@@ -10,7 +10,7 @@ import Recommendations from './pages/Recommendations';
 import FinOpsChatbot from './pages/FinOpsChatbot';
 import Reports from './pages/Reports';
 
-const API_BASE = 'http://localhost:8080/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || (typeof window !== 'undefined' && window.location.port === '5173' ? 'http://localhost:8080/api' : '/api');
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem('token') || null);

@@ -3,7 +3,9 @@
 An advanced, enterprise-grade **AWS Cloud Cost Optimization & FinOps Audit Assistant**. This system combines a **Java Spring Boot backend**, a custom-designed **React dashboard**, and **local Llama3 GenAI models** (via Ollama) to securely scan AWS accounts, analyze resource utilization, detect waste, and generate interactive, PDF-exportable savings plans.
 
 > [!NOTE]
-> 📖 **API Developer Docs**: Detailed REST API specifications, including payload schemas, request parameters, headers, and authentication flows, can be found in the [API_DOCUMENTATION.md](file:///c:/Users/K.Bhargav%20Reddy/Desktop/New%20Project/AI-Powered%20AWS%20Cloud%20Cost%20Optimization%20Assistant/API_DOCUMENTATION.md) file.
+> 📖 **API Developer Docs**: Detailed REST API specifications can be found in [API_DOCUMENTATION.md](file:///c:/Users/K.Bhargav%20Reddy/Desktop/New%20Project/AI-Powered%20AWS%20Cloud%20Cost%20Optimization%20Assistant/API_DOCUMENTATION.md).
+> 
+> 🌐 **Cloud Deployment Guide**: For step-by-step instructions to deploy online via **Render (1-Click)**, **Railway**, **AWS (App Runner / EC2)**, **Vercel**, or **Docker Compose**, check out [DEPLOYMENT_GUIDE.md](file:///c:/Users/K.Bhargav%20Reddy/Desktop/New%20Project/AI-Powered%20AWS%20Cloud%20Cost%20Optimization%20Assistant/DEPLOYMENT_GUIDE.md).
 
 ---
 
